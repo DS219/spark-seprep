@@ -56,7 +56,7 @@ When you're in Normal Mode (not typing text), you can use these commands:
 
 2. Press `i` to enter Insert Mode and type:
 
-   ```
+   ```text
    This is my first line.
    ```
 
@@ -64,7 +64,7 @@ When you're in Normal Mode (not typing text), you can use these commands:
 
 4. Press `o` to open a new line below and automatically enter Insert Mode. Type:
 
-   ```
+   ```text
    This is my second line.
    ```
 
@@ -72,7 +72,7 @@ When you're in Normal Mode (not typing text), you can use these commands:
 
 6. Press `O` (capital O) to open a new line above. Type:
 
-   ```
+   ```text
    This line goes above!
    ```
 

@@ -234,7 +234,7 @@ Should show `rag-chatbot` with `3/3` containers running.
 
 Open your browser to:
 
-```
+```text
 http://localhost:8501
 ```
 

@@ -70,7 +70,7 @@ cp ~/my-script.sh /mnt/c/Users/$USER/Desktop/
 
 You can also type the direct path in File Explorer:
 
-```
+```text
 \\wsl$\Ubuntu\home\yourusername\Documents\
 \\wsl$\Ubuntu\home\yourusername\projects\
 ```

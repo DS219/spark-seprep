@@ -17,7 +17,7 @@ RAG (Retrieval Augmented Generation) is a technique that enhances Large Language
 This tutorial runs two containers in a single pod. The model runs on your laptop with
 [llmman](../llmman-tutorial/README.md), outside the pod:
 
-```
+```text
 ┌─────────────────────────────────────────────────┐
 │                  RAG Chatbot Pod                │
 ├─────────────────────────────────────────────────┤
@@ -125,7 +125,7 @@ in PowerShell instead, joining each multi-line command into one line.
 
 Once you see "✅ RAG Chatbot is ready!", open your browser to:
 
-```
+```text
 http://localhost:8501
 ```
 
@@ -177,7 +177,7 @@ The manual setup teaches you exactly what `start.sh` does automatically, one com
 
 ## Project Structure
 
-```
+```text
 rag-chatbot-tutorial/
 ├── README.md              # This file - Quick start guide
 ├── MANUAL_SETUP.md        # Step-by-step manual setup guide

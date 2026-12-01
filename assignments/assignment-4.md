@@ -2,7 +2,7 @@
 
 Ensure that you are up to date with the upstream Github repo. Do the following before starting your assignment.
 
-```
+```bash
 cd <to your github repo path>
 git checkout main
 git fetch upstream
@@ -34,7 +34,7 @@ cd FIRSTNAME-LASTNAME
 
 Create a Containerfile to package the script you just wrote. Set the **CMD** of your container image to call your executable file.
 
-```
+```dockerfile
 ...
 CMD ./path/to/your/executable
 ...
@@ -42,7 +42,7 @@ CMD ./path/to/your/executable
 
 This is what an example Containerfile looks like
 
-```
+```dockerfile
 FROM alpine
 COPY joke.sh .
 RUN chmod +x joke.sh
@@ -57,7 +57,7 @@ Do not use the exact same script and Containerfile for your assignment, you will
 
 ## Build and tag your container image
 
-```
+```bash
 cd student-work/assignment-4/[FIRSTNAME-LASTNAME]
 podman build -t [image-name] .
 ```
@@ -71,26 +71,26 @@ Create a Personal Access Token for pushing images to your account.
 
 Login to the docker hub account you created above with podman and enter the username and token when prompted.
 
-```
+```bash
 podman login docker.io -u your-dockerhub-username
 # You will be prompted to provide your password. Paste your token as the password.
 ```
 
 Now you can push the image you built to your docker hub account.
 
-```
+```bash
 podman push [image-name] docker.io/[username]/[image-name]
 ```
 
 Make sure to run your container image with podman to ensure it runs successfully!
 
-```
+```bash
 podman run [image-name]
 ```
 
 If your script is interactive and requires user input, you need to enable the interactive and tty flags so you are able to send this input to the container. Use this command to run your container instead:
 
-```
+```bash
 podman run -it [image-name]
 ```
 
@@ -99,7 +99,7 @@ podman run -it [image-name]
 Look through [this spreadsheet](https://docs.google.com/spreadsheets/d/1AuOUA1sDAWxiYnF8unNlgG2smGdfVdGRj21wSq0_Brg/edit?usp=sharing) and pick a container image that one of your classmate's built. Choose an image that was built on the same Operating System
 as yours. When you fill out the form below, your image will also be listed, so your classmates can choose to try your image. Pull down your classmate's image and run it locally on your machine.
 
-```
+```bash
 podman pull [classmate-image]
 podman run [classmate-image]
 ```
@@ -111,7 +111,7 @@ Answer the questions in this [form](https://forms.gle/5qggqpxFKkXJyN9RA) and hit
 **Note:** Always check the files that you are comitting in your working tree before actually comitting. For this assignment, you only need 2
 files - your Containerfile and your script. Do not commit any extra files. The following command will show you your working tree always.
 
-```
+```bash
 git status
 ```
 

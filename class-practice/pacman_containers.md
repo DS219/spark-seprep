@@ -1,6 +1,6 @@
 ## Clone PacMan repository
 
-```
+```bash
 cd ~/Desktop/github
 git clone git@github.com:sallyom/mongo-pacman.git
 cd mongo-pacman
@@ -51,7 +51,7 @@ You can use Podman, Docker, or any other container build tool.
 
 You can push the image built to your docker hub account if you want. Replace **<YOURUSERNAME>** with your docker hub username.
 
-```
+```bash
 podman push pacman:latest docker.io/<YOURUSERNAME>/pacman:latest
 ```
 
