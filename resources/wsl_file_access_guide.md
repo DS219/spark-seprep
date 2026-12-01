@@ -69,6 +69,7 @@ cp ~/my-script.sh /mnt/c/Users/$USER/Desktop/
 ### Method 2: Direct Path Access
 
 You can also type the direct path in File Explorer:
+
 ```
 \\wsl$\Ubuntu\home\yourusername\Documents\
 \\wsl$\Ubuntu\home\yourusername\projects\
@@ -77,6 +78,7 @@ You can also type the direct path in File Explorer:
 ### Method 3: Command Prompt/PowerShell
 
 From Windows Command Prompt or PowerShell:
+
 ```cmd
 # Navigate to WSL files
 cd \\wsl$\Ubuntu\home\yourusername\
@@ -90,10 +92,12 @@ copy \\wsl$\Ubuntu\home\yourusername\file.txt C:\Users\YourName\Desktop\
 ### Performance Considerations
 
 **For better performance:**
+
 - Store files you'll primarily work with in Linux tools in the WSL filesystem (`~/`)
 - Store files you'll primarily work with in Windows applications in the Windows filesystem (`/mnt/c/`)
 
 **Example workflow:**
+
 ```bash
 # Good: Working on a Python project primarily in WSL
 mkdir ~/my-python-project
@@ -112,6 +116,7 @@ sudo nano /etc/wsl.conf
 ```
 
 Add these lines:
+
 ```ini
 [automount]
 root = /mnt/
@@ -119,6 +124,7 @@ options = "metadata,umask=22,fmask=11"
 ```
 
 Restart WSL after making changes:
+
 ```cmd
 # In Windows Command Prompt
 wsl --shutdown
@@ -166,14 +172,17 @@ python ~/analysis.py --input /mnt/c/Users/$USER/Documents/data.csv
 ### Common Issues
 
 **Can't find your files?**
+
 - Double-check the path: `/mnt/c/Users/YourActualUsername/`
 - Use `ls /mnt/c/Users/` to see available usernames
 
 **Permission denied errors?**
+
 - Try copying the file to your WSL home directory first
 - Check if the file is currently open in a Windows application
 
 **Performance is slow?**
+
 - Consider moving frequently-accessed files to the WSL filesystem
 - Use native Linux tools for files stored in WSL, Windows tools for files stored in Windows
 
@@ -209,6 +218,7 @@ ls -la
 ## Getting Help
 
 If you encounter issues:
+
 - Use `man` command for help with Linux commands: `man cp`
 - Check WSL documentation: `wsl --help`
 - Restart WSL if you encounter persistent issues: `wsl --shutdown` then `wsl`

@@ -49,7 +49,8 @@ RUN chmod +x joke.sh
 RUN apk add curl
 CMD ./joke.sh
 ```
-Head to https://docs.docker.com/get-started/02_our_app/ for a quick tutorial on Containerfiles/Dockerfiles. Google is your friend, use it!
+
+Head to <https://docs.docker.com/get-started/02_our_app/> for a quick tutorial on Containerfiles/Dockerfiles. Google is your friend, use it!
 
 Look at [https://github.com/DS219/spark-seprep/tree/main/student-work/assignment-4/sally-omalley](https://github.com/DS219/spark-seprep/tree/main/student-work/assignment-4/sally-omalley) as an example!
 Do not use the exact same script and Containerfile for your assignment, you will not get any points if you do!
@@ -63,27 +64,32 @@ podman build -t [image-name] .
 
 ## Create a free account on Docker hub if you don't already have one
 
-Head to Docker hub (https://hub.docker.com/) and create a free account there. Make sure to remember your username and password!
+Head to Docker hub (<https://hub.docker.com/>) and create a free account there. Make sure to remember your username and password!
 Create a Personal Access Token for pushing images to your account.
 
 ## Push the built container image to your docker hub account
 
 Login to the docker hub account you created above with podman and enter the username and token when prompted.
+
 ```
 podman login docker.io -u your-dockerhub-username
 # You will be prompted to provide your password. Paste your token as the password.
 ```
 
 Now you can push the image you built to your docker hub account.
+
 ```
 podman push [image-name] docker.io/[username]/[image-name]
 ```
 
 Make sure to run your container image with podman to ensure it runs successfully!
+
 ```
 podman run [image-name]
 ```
+
 If your script is interactive and requires user input, you need to enable the interactive and tty flags so you are able to send this input to the container. Use this command to run your container instead:
+
 ```
 podman run -it [image-name]
 ```
@@ -104,6 +110,7 @@ Answer the questions in this [form](https://forms.gle/5qggqpxFKkXJyN9RA) and hit
 
 **Note:** Always check the files that you are comitting in your working tree before actually comitting. For this assignment, you only need 2
 files - your Containerfile and your script. Do not commit any extra files. The following command will show you your working tree always.
+
 ```
 git status
 ```
@@ -118,6 +125,7 @@ git push origin assigment-4
 ```
 
 **Grading Rubric:**
+
 - Answered form questions (5 pts)
 - Container image built runs successfully (3 pts)
 - Containerfile syntax and format is correct (3 pts)

@@ -12,6 +12,7 @@ This repository contains resources and assignments for DS219: Spark Software Eng
 ## Getting Started
 
 Please complete the following before the first class:
+
 1. **Update your laptop** to the latest operating system.
 2. **Create a GitHub account** if you don’t have one.
 3. **Create a [Docker Hub](https://www.docker.com/) account**.
@@ -38,19 +39,23 @@ To ensure smooth collaboration and code quality, please follow these guidelines:
 
 - Never commit directly to the `main` branch.
 - For each assignment, create a new branch:
+
   ```bash
   git checkout -b assignment-<name>
   ```
+
 - Open a Pull Request (PR) from your assignment branch to `main` when ready for review.
 
 ### 4. Always Fetch Upstream Before Starting Work
 
 - Keep your local repository up-to-date with the latest changes from the upstream repository:
+
   ```bash
   git fetch upstream
   git checkout main
   git rebase upstream/main
   ```
+
 - This helps prevent merge conflicts and ensures you are working on the latest code.
 
 ## Need Help?

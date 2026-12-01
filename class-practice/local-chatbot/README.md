@@ -6,11 +6,12 @@ check, you can run the following from your terminal:
 ```bash
 curl localhost:8000/v1/models
 ```
+
 This should output information about what model is being served.
 
 ### Start the Streamlit application
 
-This assumes you are in this directory. If you already are in a virtual env, you 
+This assumes you are in this directory. If you already are in a virtual env, you
 can use that. If you are not, you can:
 
 ```bash
@@ -18,7 +19,7 @@ python3 -m venv venv-chatbot
 source venv-chatbot/bin/activate
 ```
 
-Install the required packages with 
+Install the required packages with
 
 ```bash
 pip3 install -r requirements.txt
@@ -47,4 +48,4 @@ streamlit run chatbot.py
 # Ctrl-C to exit program
 ```
 
-Feel free to use any python package manager, you don't need to use venv. 
+Feel free to use any python package manager, you don't need to use venv.

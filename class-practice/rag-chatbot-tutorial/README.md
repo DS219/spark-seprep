@@ -113,6 +113,7 @@ chmod +x start.sh
 ```
 
 The script will:
+
 - Check that `llmman serve` is running
 - Build the chatbot application container (fast if you already built it)
 - Start both containers in a pod
@@ -137,6 +138,7 @@ http://localhost:8501
 5. Ask questions about your document in the chat!
 
 Example questions:
+
 - "What is the main topic of this document?"
 - "Summarize the key points"
 - "What does the document say about [specific topic]?"
@@ -148,6 +150,7 @@ Example questions:
 Want to understand what's happening under the hood?
 
 **👉 See [MANUAL_SETUP.md](MANUAL_SETUP.md)** for a complete step-by-step guide that walks through:
+
 - Creating pods and volumes manually
 - Starting each container individually
 - Understanding networking and configuration
@@ -299,6 +302,7 @@ chunk_size = int(os.getenv("CHUNK_SIZE", "512"))  # Try 256, 1024, etc.
 ### Add More File Types
 
 Extend `read_file()` in `app/rag_app.py` to support:
+
 - Word documents (`.docx`)
 - Markdown (`.md`)
 - CSV files (`.csv`)
@@ -343,6 +347,7 @@ which is fine for small documents.
 
 **Q: How accurate is it?**
 A: The quality depends on:
+
 - How well your question relates to the document content
 - The chunk size (too small = missing context, too large = irrelevant info)
 - The model's capabilities (small 4B models are good but not perfect)
