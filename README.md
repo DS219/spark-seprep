@@ -23,11 +23,6 @@ Please complete the following before the first class:
 
 To ensure smooth collaboration and code quality, please follow these guidelines:
 
-### 1. Use CodeRabbit for Pull Requests
-
-- CodeRabbit is enabled for this repository to help review your code and provide automated feedback.
-- Make sure you address CodeRabbit's comments before the assignment deadline.
-
 ### 2. Write Clear Commit Messages
 
 - Every commit should have a concise and descriptive message explaining **what** and **why**.
