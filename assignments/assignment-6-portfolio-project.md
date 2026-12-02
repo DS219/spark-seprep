@@ -21,7 +21,7 @@ the repository is public or shared with the instructor.
 | | **Total** | | **50** |
 
 Work on branches and merge to `main` through pull requests, following our
-[class Git practices](../README.md). 
+[class Git practices](../README.md).
 
 ## Ground rules
 
@@ -82,10 +82,12 @@ Required:
 - **Source files** organized in a sensible layout, for example `src/` or a single
   well-named script for a small tool.
 - A **`Containerfile`** that builds and runs your project (optional):
+
   ```bash
   podman build -t my-project .
   podman run --rm my-project        # add -p PORT:PORT for a web app
   ```
+
 - A **`.gitignore`** that excludes `node_modules/`, virtual environments, build
   output, `.env`, and other generated files.
 - **Commit history** with descriptive messages, and work merged through PRs.
@@ -150,7 +152,7 @@ Suggestion:
 If you will demo, have your demo running before your
 turn.
 
-In the Blackboard form, submit your repository URL and presentation notes (include the 4 points above) 
+In the Blackboard form, submit your repository URL and presentation notes (include the 4 points above)
 
 | Points | Criteria |
 | ---: | --- |

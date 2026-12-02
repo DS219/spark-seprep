@@ -2,7 +2,6 @@
 
 Lesson 2 gives students a practical mental model for terminals, shells, Linux filesystems, permissions, and SSH
 
-
 ## Learning objectives
 
 By the end of class, students should be able to:

@@ -9,6 +9,7 @@ Use this guide to learn the internals, then use `start.sh` for quick deployment!
 ## Overview
 
 We will:
+
 1. Create a Podman pod with port mappings
 2. Start PostgreSQL with pgvector extension
 3. Start the llmman model server on your laptop
@@ -52,6 +53,7 @@ podman pod create \
 ```
 
 **What this does**:
+
 - Creates a pod named `rag-chatbot`
 - Maps port 8501 (Streamlit UI) from the pod to your host
 - All containers in this pod share the same network namespace (they can talk via localhost)
@@ -75,6 +77,7 @@ podman run -d --rm \
 ```
 
 **What this does**:
+
 - Runs PostgreSQL 16 with the pgvector extension
 - Attaches it to our pod (so it shares the network)
 - Sets up database credentials
@@ -82,15 +85,19 @@ podman run -d --rm \
 - The `-d` flag runs it in detached mode (background)
 
 **Check**:
+
 ```bash
 podman ps --pod
 ```
+
 You should see `rag-chatbot-pgvector` running in the `rag-chatbot` pod.
 
 **Test the database** (wait ~5 seconds for startup):
+
 ```bash
 podman exec rag-chatbot-pgvector psql -U postgres -d ragdb -c "SELECT version();"
 ```
+
 You should see PostgreSQL version information.
 
 ---
@@ -108,6 +115,7 @@ on your laptop, where it can use your GPU. You set it up in the
 [llmman tutorial](../llmman-tutorial/README.md).
 
 **Test it** from your first terminal:
+
 ```bash
 curl http://127.0.0.1:17434/v1/models
 ```
@@ -126,6 +134,7 @@ podman build -t rag-chatbot-app:latest ./app
 ```
 
 **What this does**:
+
 - Reads the `app/Containerfile`
 - Creates a Python 3.11 environment
 - Installs dependencies from `requirements.txt`
@@ -136,9 +145,11 @@ The image is about 2.2 GB, mostly PyTorch for the embedding model. It took about
 4 minutes to build on our test Mac, so do this step at home if you can.
 
 **Check**:
+
 ```bash
 podman images | grep rag-chatbot-app
 ```
+
 You should see `localhost/rag-chatbot-app` with tag `latest`.
 
 ---
@@ -164,6 +175,7 @@ podman run -d --rm \
 ```
 
 **What this does**:
+
 - Runs the chatbot container we just built
 - Attaches to our pod (can reach the database via localhost)
 - Configures environment variables:
@@ -177,14 +189,16 @@ podman run -d --rm \
   - `COLLECTION_NAME`: Name for the vector collection in the database
 
 **Check**:
+
 ```bash
 podman logs -f rag-chatbot-app
 ```
 
 Look for:
+
 - "Connecting to PostgreSQL..."
 - "You can now view your Streamlit app in your browser"
-- "Network URL: http://0.0.0.0:8501"
+- "Network URL: <http://0.0.0.0:8501>"
 
 Press `Ctrl+C` to stop following logs.
 
@@ -199,6 +213,7 @@ podman ps --pod
 ```
 
 You should see **3 containers** running:
+
 1. Pod infra container (infrastructure)
 2. `rag-chatbot-pgvector` (database)
 3. `rag-chatbot-app` (Streamlit UI)
@@ -206,9 +221,11 @@ You should see **3 containers** running:
 The model server, llmman, runs on your laptop, so it is not in this list.
 
 **Pod status**:
+
 ```bash
 podman pod ps
 ```
+
 Should show `rag-chatbot` with `3/3` containers running.
 
 ---
@@ -217,7 +234,7 @@ Should show `rag-chatbot` with `3/3` containers running.
 
 Open your browser to:
 
-```
+```text
 http://localhost:8501
 ```
 

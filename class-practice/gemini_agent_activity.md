@@ -5,7 +5,7 @@ that can take an action on its own, the same "observe, inspect, choose, act"
 loop from tonight's slides, built with about 20 lines of Python.
 
 Bring: a free Gemini API key (Google AI Studio). If you don't have one yet,
-stop here and create one first: https://aistudio.google.com/apikey
+stop here and create one first: <https://aistudio.google.com/apikey>
 
 Windows: use your WSL terminal, same as Lesson 2. Every command below is
 bash and works there unchanged.

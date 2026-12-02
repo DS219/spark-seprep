@@ -78,7 +78,7 @@ Copy-Item -Recurse ..\..\..\..\images .\images
 RUN uv sync --frozen --no-dev --extra tracing
 ```
 
-and delete ` --extra tracing`, so it reads:
+and delete `--extra tracing`, so it reads:
 
 ```dockerfile
 RUN uv sync --frozen --no-dev
