@@ -38,7 +38,7 @@ Start by asking: *"If you were hiring a junior developer now that everyone
 has AI coding tools, what would you want to see?"* Collect answers on the board,
 then fill in what's missing.
 
-**Talking points**
+### Talking points
 
 - **Writing code is no longer the scarce skill.** Agents write code quickly.
   The valuable skills are deciding what to build, breaking it into parts,

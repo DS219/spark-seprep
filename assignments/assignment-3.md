@@ -1,27 +1,26 @@
 # Assignment 3
 
-**Objective:**
+## Objective
 
 This assignment aims to enhance your version control skills by guiding you through setting up GitHub repositories, creating files,
 submitting pull requests, and establishing an upstream repository.
 
-**Instructions:**
+## Instructions
 
-**1. GitHub Repository Setup:**
+### 1. GitHub Repository Setup
 
-   - Work within the `DS219/spark-seprep/student-work/assignment-3` directory structure on GitHub.
-
+- Work within the `DS219/spark-seprep/student-work/assignment-3` directory structure on GitHub.
 
 ===================================================================================================
 **Note:** Only do steps 2 and 3 if you didn't do so in class
 
-**2. Forking the Main Repository:**
+### 2. Forking the Main Repository
 
-   - Create a fork of the `DS219/spark-seprep` repository.
+- Create a fork of the `DS219/spark-seprep` repository.
 
-**3. Cloning your Fork:**
+### 3. Cloning your Fork
 
-   - Clone your fork of the `DS219/spark-seprep` repository.
+- Clone your fork of the `DS219/spark-seprep` repository.
 
    ```bash
    mkdir -p ~/github
@@ -35,17 +34,16 @@ submitting pull requests, and establishing an upstream repository.
 
 ===================================================================================================
 
+### 4. Create your File
 
-**4. Create your File**
-
-   - Create a markdown file in the `student-work/assignment-3/` folder with the following nomenclature: `yourname.md`. Take a look at the [example here.](https://github.com/DS219/spark-seprep/blob/main/student-work/assignment-3/sallyomalley.md) 
-   - Add a header using `#` and add your name.
-   - Then in normal text add an introduction with your favorite programming language and why.
-   - Add another header under your introduction, `## Example code`
-   - Underneath that, add a short example of your code, using "triple backticks" `````
-   - Add a third header with `### Code Explanation` to describe the code and how to run it.
-   - Make sure to preview your file to ensure the markdown format you used is correct (spaces and new lines are important in markdown).
-   - Again, Use the [example](https://github.com/DS219/spark-seprep/blob/main/student-work/assignment-3/sallyomalley.md) to help you. You can view the `raw` format to see the text un-rendered.
+- Create a markdown file in the `student-work/assignment-3/` folder with the following nomenclature: `yourname.md`. Take a look at the [example here.](https://github.com/DS219/spark-seprep/blob/main/student-work/assignment-3/sallyomalley.md)
+- Add a header using `#` and add your name.
+- Then in normal text add an introduction with your favorite programming language and why.
+- Add another header under your introduction, `## Example code`
+- Underneath that, add a short example of your code, using "triple backticks" `````
+- Add a third header with `### Code Explanation` to describe the code and how to run it.
+- Make sure to preview your file to ensure the markdown format you used is correct (spaces and new lines are important in markdown).
+- Again, Use the [example](https://github.com/DS219/spark-seprep/blob/main/student-work/assignment-3/sallyomalley.md) to help you. You can view the `raw` format to see the text un-rendered.
 
    ```bash
    git checkout main
@@ -63,29 +61,30 @@ submitting pull requests, and establishing an upstream repository.
    ```
 
 If you messed up and need to add/update the changes you have already pushed, DO NOT create a new commit, just ammend to your existing commit with the commands below
+
 ```bash
 git add yourname.md
 git commit --amend
 ```
 
-**5. Final PR to Main Upstream:**
+### 5. Final PR to Main Upstream
 
-   - Submit a pull request to the main upstream repository (`DS219/spark-seprep`) containing the changes to `student-work/assignment-3/yourname.md`.
-   - Fill out the Blackboard form with a link to your PR to complete your submission!
+- Submit a pull request to the main upstream repository (`DS219/spark-seprep`) containing the changes to `student-work/assignment-3/yourname.md`.
+- Fill out the Blackboard form with a link to your PR to complete your submission!
 
-**Important Notes:**
+## Important Notes
 
 - Maintain clear and descriptive commit messages.
 - Thoroughly review your work during the pull request phase.
 - Seek assistance from your instructor if any issues arise.
 
-**Submission:**
+## Submission
 
 - Complete a pull request within the GitHub repository.
 - Ensure all steps are finished, including setting up upstream repositories, and submit the final pull request to the main upstream repository.
 - Fill out the form with a link to your pull request to complete your submission.
 
-**Grading Rubric**
+## Grading Rubric
 
 - Descriptive and clear commit message + only 1 commit in your PR (10 pts)
 - No extra junk files in PR + correct contents and syntax of file (5 pts)

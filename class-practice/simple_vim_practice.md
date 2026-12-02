@@ -5,9 +5,11 @@ Vim is a powerful text editor that runs in the terminal. It has two main modes: 
 ### Opening and Closing Files
 
 1. **Open a file with Vim**:
+
    ```bash
    vi practice.txt
    ```
+
    When you open Vim, you start in Normal Mode.
 
 2. **Close Vim without saving**:
@@ -27,11 +29,13 @@ Vim is a powerful text editor that runs in the terminal. It has two main modes: 
 ### Switching Between Modes
 
 **Normal Mode** → **Insert Mode**:
+
 - Press `i` to insert text at the cursor position
 - Press `o` to open a new line below the cursor and enter Insert Mode
 - Press `O` (capital O) to open a new line above the cursor and enter Insert Mode
 
 **Insert Mode** → **Normal Mode**:
+
 - Press `Esc` to return to Normal Mode
 
 ### Basic Editing in Normal Mode
@@ -45,26 +49,30 @@ When you're in Normal Mode (not typing text), you can use these commands:
 ### Practice Exercise
 
 1. Open a new file:
+
    ```bash
    vi practice.txt
    ```
 
 2. Press `i` to enter Insert Mode and type:
-   ```
+
+   ```text
    This is my first line.
    ```
 
 3. Press `Esc` to return to Normal Mode.
 
 4. Press `o` to open a new line below and automatically enter Insert Mode. Type:
-   ```
+
+   ```text
    This is my second line.
    ```
 
 5. Press `Esc` to return to Normal Mode.
 
 6. Press `O` (capital O) to open a new line above. Type:
-   ```
+
+   ```text
    This line goes above!
    ```
 
@@ -81,7 +89,7 @@ When you're in Normal Mode (not typing text), you can use these commands:
 ### Quick Reference
 
 | Action | Command |
-|--------|---------|
+| -------- | --------- |
 | Enter Insert Mode (at cursor) | `i` |
 | Enter Insert Mode (new line below) | `o` |
 | Enter Insert Mode (new line above) | `O` |
@@ -93,4 +101,5 @@ When you're in Normal Mode (not typing text), you can use these commands:
 | Save and quit | `:wq` |
 
 ### Tip
+
 You can always tell if you're in Insert Mode by looking at the bottom of the screen. If you see `-- INSERT --`, you're in Insert Mode. If you don't see anything, you're in Normal Mode.

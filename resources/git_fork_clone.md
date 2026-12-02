@@ -6,7 +6,7 @@
 2. Go to GH `yourname/cool-repository` and from there, go to the green `Code` button to copy the git clone command.
 
 3. Open a Terminal and clone your forked repository to create a local copy.
-     
+
     ```bash
     cd /path/to/directory/with/github.com
     git clone <paste from 2. above>
@@ -14,7 +14,7 @@
     ```
 
 4. You now have a local copy of **your** fork of the cool-repository. You probably want to add a `git remote` to track the original `someones/cool-repository`.
-     
+
     ```bash
     git remote -v
     # you should see 'origin' as 'git@github.com:yourname/cool-repository.git'
@@ -23,7 +23,7 @@
     ```
 
 5. Continuously keep _your_ local and remote `main` branch even with _someones_ `main` branch
-     
+
     ```bash
     git checkout main
     git fetch --all
@@ -46,7 +46,7 @@
     git push origin new-branch
     ```
 
-    - You might now visit GH to open a PR, comparing `yourname/new-branch` to `someones/main` 
+    - You might now visit GH to open a PR, comparing `yourname/new-branch` to `someones/main`
 
 8. You might want to clean up your branches!
 
@@ -61,6 +61,7 @@
     ```bash
     git push origin :new-branch
     ```
+
 **NOTE**
   `origin` is the default remote name given to a local clone, and `upstream` is my habit. You can update to anything with:
 
