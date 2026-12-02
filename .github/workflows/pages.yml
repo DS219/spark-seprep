@@ -38,6 +38,7 @@ jobs:
             lessons/lesson-8/package-lock.json
             lessons/lesson-9/package-lock.json
             lessons/lesson-10/package-lock.json
+            lessons/lesson-11/package-lock.json
 
       - name: Install Lesson 1 dependencies
         working-directory: lessons/lesson-1
@@ -142,6 +143,19 @@ jobs:
         run: |
           mkdir -p site/lesson-10/presenter
           cp site/lesson-10/index.html site/lesson-10/presenter/index.html
+
+      - name: Install Lesson 11 dependencies
+        working-directory: lessons/lesson-11
+        run: npm ci
+
+      - name: Build Lesson 11
+        working-directory: lessons/lesson-11
+        run: npm run build -- --base /spark-seprep/lesson-11/ --out ../../site/lesson-11
+
+      - name: Add Lesson 11 presenter entry point
+        run: |
+          mkdir -p site/lesson-11/presenter
+          cp site/lesson-11/index.html site/lesson-11/presenter/index.html
 
       - name: Add course index
         run: cp lessons/index.html site/index.html
