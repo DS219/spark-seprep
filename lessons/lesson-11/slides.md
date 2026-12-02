@@ -200,6 +200,27 @@ The same file is read by the Action and by the local command, so local and CI re
 
 <p class="lede">It only reports. It never changes your files.</p>
 
+
+---
+
+# Is this free?
+
+**Public repos: yes.** Standard GitHub-hosted runners cost nothing, with no minute limit.
+
+**Private repos:** a monthly credit, then pay per minute.
+
+| Plan | Included each month |
+| --- | --- |
+| Free | $12 (about 2,000 Linux minutes) |
+| Pro / Team | $18 |
+| Enterprise | $300 |
+
+<p class="lede">Linux runner: $0.006/minute. Our check: about 10 seconds.</p>
+
+<!--
+The VMs are real cloud machines and cost GitHub real money. Short runs just make each one cheap. Paying customers (private-repo overage, larger runners, Team and Enterprise plans) cover the cost, and free open-source CI keeps developers on GitHub. Without a payment method on file, usage is blocked when the credit runs out, so nobody gets a surprise bill. Larger runners are billed even on public repos. Source: docs.github.com/en/billing/concepts/product-billing/github-actions
+-->
+
 ---
 
 # Reading a failure
